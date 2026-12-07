@@ -103,7 +103,10 @@ by default; the agent adds one at once, or approves a pending one, only when you
 to. Memory imports and proposed skills always wait for your approval in the myBrain app.
 
 Ask (`mcp:orchestrator`): `ask_mybrain`, a full answer synthesized over your brain with
-citations. It is rate limited and spends your plan quota.
+citations. It is rate limited and spends your plan quota. An AI model writes the answer:
+in Private mode (the default), a model myBrain runs on its own infrastructure; in Public
+mode, the OpenAI, Anthropic or Google model you choose in myBrain, run by that provider.
+See [Who writes `ask_mybrain` answers](plugins/mybrain/README.md#who-writes-ask_mybrain-answers).
 
 ## Registry
 
