@@ -21,6 +21,23 @@ uses it; there is no key to copy.
 - **The `mybrain` skill**: when to reach for your brain, which tool to use first, how to
   cite what comes back, and how to save only what you asked to keep.
 
+## Who writes `ask_mybrain` answers
+
+`ask_mybrain` is the one tool where an AI model writes the answer. It sends your question,
+with excerpts from your sources, to a language model, and returns what the model writes,
+with citations. Which model, and who runs it, follows the processing mode you choose in
+myBrain:
+
+- **Private mode** (the default for new accounts): models that myBrain runs on its own
+  infrastructure. Your question and your excerpts are not sent to an outside AI provider.
+- **Public mode**: the model you choose in myBrain among those it offers from OpenAI,
+  Anthropic and Google, run by that provider under a contract that forbids training on
+  your data.
+
+You can also name a model when you ask, within what your plan allows. Every answer says
+which mode produced it (`processing_mode`). The other tools return your saved content as
+it is; no model writes their answers.
+
 ## Install
 
 - **Claude (web, desktop, mobile)**: find myBrain in the directory, under Customize,

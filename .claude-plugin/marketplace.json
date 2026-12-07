@@ -11,7 +11,7 @@
     {
       "name": "mybrain",
       "source": "./plugins/mybrain",
-      "description": "Search, explore and add to your myBrain from Claude: your files, notes, videos and saved memories as a knowledge graph."
+      "description": "Search, explore and add to your myBrain from Claude: your files, notes, videos and saved memories as a knowledge graph. ask_mybrain answers are written by AI models myBrain runs, or by the OpenAI, Anthropic or Google model you choose."
     }
   ]
 }
