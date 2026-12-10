@@ -80,9 +80,8 @@ stop retrying.
 A skill is a procedure the user wrote in myBrain for requests of one kind ("when I ask
 for a briefing on a client…"): the steps, the shape of the answer, where in their brain
 to look first. Each skill the user serves to agents is a prompt of this server, named by
-its slug (`/mcp__<server>__<slug>` in Claude Code, where `<server>` is the name the server
-was registered under, `mybrain` in the product guides), and `list_skills` / `get_skill` reach
-the same skills in clients without prompts.
+its slug (listed under the name the server was registered with, `mybrain` in the product
+guides), and `list_skills` / `get_skill` reach the same skills in clients without prompts.
 
 1. **Before answering a request that a skill may cover**, check the skills once per
    session: the prompts list, or `list_skills` (name and when each applies). Match on the
@@ -97,8 +96,8 @@ the same skills in clients without prompts.
    skill"), call `propose_skill(title, description, instructions)`. It lands as a
    **pending** skill that the user approves in myBrain (Skills, Pending tab); it is not
    active, not listed and not a prompt until then, so never treat it as one.
-5. `get_skill` also returns the skill as a `SKILL.md` (Agent Skills); offer to install it
-   where this client keeps skills only when the user wants the skill without the server.
+5. `get_skill` also returns the skill in the Agent Skills format; offer to keep a copy
+   among this client's own skills only when the user wants the skill without the server.
 
 ## Reading: which tool, in this order
 

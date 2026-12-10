@@ -13,11 +13,10 @@ uses it; there is no key to copy.
 
 ## What it adds
 
-- **The myBrain connector** (`https://mcp.mybrain.ai/mcp/`): tools to search passages and
-  sources, explore the knowledge graph, recall the memories you saved in myBrain, read
-  your myBrain chat history, ask myBrain for a synthesized answer, and add sources. If you
-  already added myBrain as a connector, the plugin uses the same server, so you see one
-  set of tools.
+- **The myBrain connector**: tools to search passages and sources, explore the knowledge
+  graph, recall the memories you saved in myBrain, read your myBrain chat history, ask
+  myBrain for a synthesized answer, and add sources. If you already added myBrain as a
+  connector, the plugin uses the same server, so you see one set of tools.
 - **The `mybrain` skill**: when to reach for your brain, which tool to use first, how to
   cite what comes back, and how to save only what you asked to keep.
 
@@ -38,18 +37,10 @@ You can also name a model when you ask, within what your plan allows. Every answ
 which mode produced it (`processing_mode`). The other tools return your saved content as
 it is; no model writes their answers.
 
-## Install
+## Add it to Claude
 
-- **Claude (web, desktop, mobile)**: find myBrain in the directory, under Customize,
-  Plugins, and add it.
-- **Claude Code**:
-
-```bash
-claude plugin marketplace add mybrain-ai/mcp
-claude plugin install mybrain@mybrain
-```
-
-Then run `/mcp` and choose Authenticate for `mybrain`.
+Find myBrain in the Claude directory, under Customize, Plugins, and add it. The first
+time Claude uses a myBrain tool, it asks you to sign in to your myBrain account.
 
 ## Your data
 
