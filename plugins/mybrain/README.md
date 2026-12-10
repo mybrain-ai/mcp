@@ -14,9 +14,9 @@ uses it; there is no key to copy.
 ## What it adds
 
 - **The myBrain connector**: tools to search passages and sources, explore the knowledge
-  graph, recall the memories you saved in myBrain, read your myBrain chat history, ask myBrain for a synthesized answer, and add sources. If you
-  already added myBrain as a connector, the plugin uses the same server, so you see one
-  set of tools.
+  graph, recall the memories you saved in myBrain, read your myBrain chat history, ask
+  myBrain for a synthesized answer, and add sources. If you already added myBrain as a
+  connector, the plugin uses the same server, so you see one set of tools.
 - **The `mybrain` skill**: when to reach for your brain, which tool to use first, how to
   cite what comes back, and how to save only what you asked to keep.
 
